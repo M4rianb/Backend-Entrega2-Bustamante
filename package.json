@@ -1,5 +1,6 @@
 {
   "dependencies": {
-    "react-router-dom": "^7.9.4"
+    "express-handlebars": "^8.0.2",
+    "socket.io": "^4.8.1"
   }
 }
